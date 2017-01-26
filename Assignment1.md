@@ -6,7 +6,7 @@
 
 Create a Github Account and a repository in Github with Source and Documentation folders and cloned the repository into local Github. I have placed the screenshots and Pseudocode for the OddManOut Problem.  
 
-**Pseudocode for the ODDMANOUT Problem:**
+### Pseudocode for the ODDMANOUT Problem:
 
 Perform the XOR operation of all the values in the array.
 
@@ -26,7 +26,7 @@ end
 
 The result variable contains the value which is Odd from the given list of array.
 
-**Zenhub:**
+###Zenhub:
 
 By using Zenhub tool I have created 3 Iterations and 5 tasks
 
