@@ -11,11 +11,17 @@ Create a Github Account and a repository in Github with Source and Documentation
 Perform the XOR operation of all the values in the array.
 
 Given an unsorted array of Integers array[0..n-1]
+
 function OddManOut(a,n)
+
 result = 0
+
 for i in array
+
 result = result XOR array[i]
+
 return result
+
 end
 
 The result variable contains the value which is Odd from the given list of array.
