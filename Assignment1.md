@@ -1,4 +1,4 @@
-#Name : Manasa Thipparthi
+**Name** : Manasa Thipparthi
 
 **Class ID** : 40
 
@@ -26,15 +26,15 @@ By using Zenhub tool I have created 3 Iterations and 5 tasks
 
 **screenshots for the Analytics Graph:**
 
-### Iteration 1:
+**Iteration 1:**
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-1/Documentation/Screenshots/Iteration1.PNG]]
 
-### Iteration 2:
+**Iteration 2:**
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-1/Documentation/Screenshots/Iteration2.PNG]]
 
-### Iteration 3:
+**Iteration 3:**
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-1/Documentation/Screenshots/Iteration3.PNG]]
 
