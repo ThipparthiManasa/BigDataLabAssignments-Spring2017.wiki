@@ -8,7 +8,7 @@ This program takes text data as input processes it and generates an output conta
 
 ### Program:
 
-This the program that reads the input file, counts the number of words in the text file and creates an output file and stores the result in the output file.
+This the spark program that reads the input file, counts the number of words in the text file using Spark Transformation like **map, flatMap, sortByKey** and Spark Actions like **forEach(), collect(), count()** and creates an output file and stores the result in the output file.
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-2/Documentation/Screenshots/Program.png]]
 
