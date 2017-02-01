@@ -28,4 +28,4 @@ This is the output file containing count of words with alphabets sorted in ascen
 
 This is the MapReduce diagram of the Usecase
 
-[[]] 
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-2/Documentation/Screenshots/MapReduce.PNG]] 
