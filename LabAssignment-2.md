@@ -1,6 +1,6 @@
-Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
+### Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
 
-Present your use case in map reduce paradigm as shown below (for word count)
+### Present your use case in map reduce paradigm as shown below (for word count)
 
 ### Usecase:
 
