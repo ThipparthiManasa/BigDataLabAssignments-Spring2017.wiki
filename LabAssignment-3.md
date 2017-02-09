@@ -68,4 +68,6 @@ This is the program that performs the K Means Clustering on the Data set
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/ImageAnnotations.PNG]]
 
+**Summary:**
 
+I have took a video of cartoon and performed Video Annotations on that. After the video is processed and key frames are generated we have obtained some annotations like **Image, art, winter, desktop, design, nature, travel, graphic** etc. By this it can be summarized that the video contains cliparts related to cartoons and some images and nature etc
