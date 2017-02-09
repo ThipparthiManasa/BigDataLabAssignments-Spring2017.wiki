@@ -2,7 +2,7 @@
 
 **Write a spark program for the following Machine Learning Tasks.**
 
-**Implement to build a linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction. Define your own datasets**
+**1. Implement to build a linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction. Define your own datasets**
 
 **Solution:**
 
@@ -23,7 +23,8 @@ This is the program that generates the Linear Regression Model for the created d
 **Output:**
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/LinearRegressionOutput.png]]
-**Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets**
+
+**2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets**
 
 **Solution:**
 
@@ -41,7 +42,9 @@ This is the program that performs the K Means Clustering on the Data set
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KMeansOutput.png]]
 
-**Video Annotation:Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API**
+##Video Annotation
+
+**Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API**
 
 **Solution:**
 
