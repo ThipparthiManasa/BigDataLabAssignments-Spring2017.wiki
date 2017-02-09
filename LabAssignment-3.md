@@ -14,18 +14,36 @@ I have created dataset for the given scenario by considering **Location** and ac
 
 This is the program that generates the Linear Regression Model for the created data set
 
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/LinearRegressionProgram.png]]
 
+**Input Data:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/LinearRegressionInput.png]]
+
+**Output:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/LinearRegressionOutput.png]]
 **Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets**
 
 **Solution:**
 
-Perform K Means CLustering 
+**Program:**
+
+This is the program that performs the K Means Clustering on the Data set
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KMeansProgram.png]]
+
+**Input:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KMeansInput.png]]
+
+**Output:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KMeansOutput.png]]
 
 **Video Annotation:Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API**
 
 **Solution:**
-
-Video Annotation:
 
 **KeyFrame Detection:**
  
