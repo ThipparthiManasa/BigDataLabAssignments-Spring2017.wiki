@@ -6,6 +6,34 @@
 
 **Solution:**
 
+Linear Regression Model:
+
+I have created dataset for the given scenario by considering **Location** and activities such as **feeding, sleeping, grooming, fighting** as the parameters. By considering the data set I have run the linear regression model by considering 95% of the data as **"Training Data"** and 5% of the data as **"Testing Data"** and obtained Training Mean Squared Error and Testing Mean Squared Error as the Output.
+
+Program:
+
+This is the program that generates the Linear Regression Model for the created data set
+
+KeyFrame Detection:
+ 
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KeyFrameDetection.png]]
+
+Frames Generated:
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/KeyFrames.png]]
+
+Image Annotation:
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/ImageAnnotation.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/AnnotationsOutput.png]]
+
+Clarifai API:
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/ClarifaiApi.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-3/Documentation/Screenshots/ImageAnnotations.PNG]]
+
 **Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets**
 
 **Solution:**
