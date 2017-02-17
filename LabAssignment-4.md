@@ -9,20 +9,20 @@ Data set used in this scenario are the multiple things we frequently use in our 
 
 Different Categories of images used in this scenario are apple, bag, books, cake, chocolate, laptop, lock, mobile, trees, watch.
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/ImageCategories.jpeg]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Image%20Classification.png]]
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/TrainData.png]]
 
 Key Descriptors:
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/KeyDescriptors.jpeg]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Key%20Distributors.png]]
 
 Histograms:
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Histograms.jpeg]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Histograms.png]]
 
 Confusion Matrix and Accuracy:
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/ConfusionMatrices.jpeg]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Confusion%20Matrix.png]]
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/ConfusionMatrix.jpeg]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-4/Documentation/Screenshots/Final%20Confu%20Matrix.png]]
