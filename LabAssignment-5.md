@@ -38,15 +38,25 @@ Different Categories of images used in this scenario are clock, mobile and compu
 
 When a particular image is selected it is passed from client to scala using server and predict the type of particular image.
 
-[[]]
+Run the sever using spark and then type the superstatic -g command in cmd to run the client application 
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/ImageClassiprg.png]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/image.png]]
 
-[[]]
+This is the default view of the application where all the test images are displayed 
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/1.png]]
+
+Once we select an image and click on predict button it will connect the client to spark and predict the type of image
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/4.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/2.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/3.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/ImageClassification_UIApplication/5.png]]
 
 ### 3.Google Conversion Actions API:
 Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video.
