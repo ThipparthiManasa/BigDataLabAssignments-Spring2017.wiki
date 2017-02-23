@@ -63,29 +63,33 @@ Build a simple application to have a conversion using Google Conversation Action
 
 I have build a agent using API.AI and created Intents and Entities about the video summary. Created documents in MLAB and deployed the jar file in heroku and generated the webhook url.
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/heroku.PNG]]
 
 **Agent:**
 
-Created VideoSummary Agent in API.AI 
+Created Video Summary Agent in API.AI 
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/Welcome.png]]
 
 **Intents:**
 
-Created Intents in API.AI related to the VideoSummary like default welcome intent, review of the summary, top annotations in the video and summary of the video etc.  
+Created Intents in API.AI related to the Video Summary like default welcome intent, review of the summary, top annotations in the video and summary of the video etc.  
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/Intents.png]]
+
+Entities:
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/Entities.png]]
 
 **Webhook URL:**
 
 Place the URL generated from heroku in the Fulfillment window
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/webhook.png]]
 
 **Web Simulator Output:**
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/Output1.png]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/Output2.png]]
 
