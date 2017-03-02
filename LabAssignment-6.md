@@ -37,6 +37,28 @@ I have run the feature extraction program with the same images and obtained the 
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/ObjectFeatureExtraction.png]]
 
+### Decision Tree:
+
+I have run the decision tree program with the features obtained after running the feature extraction program and obtained the Accuracy and Confusion Matrix
+
+**Input Program:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/DecisionTreeProgram.png]]
+
+**Output:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/DecisionTree.png]]
+
+### Random Forest:
+
+**Input Program:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/RandomForestProgram.png]]
+
+**Output:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/RandomForest.png]]
+
 ### 2.Android Application using Spark API/Clarifai API:
 Write an Android application
 1)Image classification (fuzzy) and object detection through the Spark API
@@ -55,13 +77,13 @@ In this I have developed an android application which will allow us to capture a
 
 In this program I have run the server using Spark
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/SparkAPI1.png]]
 
 I have developed and android application which will allow us to select an image and performs Clarifai API on that image and specifies the annotations in the image.
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/Clarifai1.png]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/Clarifai2.png]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/Clarifai1.png]]
 
