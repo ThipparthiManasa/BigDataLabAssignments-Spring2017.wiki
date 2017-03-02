@@ -77,7 +77,7 @@ In this I have developed an android application which will allow us to capture a
 
 In this program I have run the server using Spark
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-6/Documentation/Screenshots/Server.png]]
 
 I have developed and android application which will allow us to select an image and performs Clarifai API on that image and specifies the annotations in the image.
 
