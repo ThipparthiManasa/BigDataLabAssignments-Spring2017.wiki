@@ -6,9 +6,9 @@
 
 **c.Implement cross-validation**
 
-Our goal of this assignment is to generate a linear regression model using one of the existing data sets. Here in my case I have opted the Boston data set and built a model based on this data set.
+In this I have generated a linear regression model using the any of the existing data. Here I have considered the Boston data set and built a data set using that data set.
 
-Overview of Boston dataset
+**Boston Dataset:**
 
 Concerns housing values in suburbs of Boston.
 
@@ -32,8 +32,8 @@ LSTAT % lower status of the population
 MEDV Median value of owner-occupied homes in $1000's
 So now we have imported various libraries we needed for implementing the Linear regression model which are * matplotlib * sklearn * pandas
 
-After we import these libraries we can now retreive the boston data and start building our model. I have then split the data into testing and training sets and calculated the training and testing errors.
-
+After importing all these libraries we can retrieve the boston data and build the model. I have then split the data into parts training and testing data and calculated the training error and testing errors.
+ 
 **Screenshots:**
 
 **Program**
@@ -50,6 +50,10 @@ Output:
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-7/Documentation/Screenshots/Graph%20(4).PNG]]
 
-In this way we have calculated the testing cost, training cost, weights, bias and MSE are as below
+In this way I have calculated the testing cost and training cost, weights, bias and Mean Squared Error 
 
-Training cost= 36.2497 W= 3.35098 b= -2.07693 Testing... (Mean square loss Comparison) Testing cost= 1.42109e-14 Absolute mean square loss difference: 36.2497
+**Training cost= 36.2497 **
+**W= 3.35098 **
+**b= -2.07693 **
+**Testing... (Mean square loss Comparison) Testing cost= 1.42109e-14 **
+**Absolute mean square loss difference: 36.2497**
