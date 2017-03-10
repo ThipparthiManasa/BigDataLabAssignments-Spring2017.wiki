@@ -52,8 +52,8 @@ Output:
 
 In this way I have calculated the testing cost and training cost, weights, bias and Mean Squared Error 
 
-**Training cost= 36.2497 **
-**W= 3.35098 **
-**b= -2.07693 **
-**Testing... (Mean square loss Comparison) Testing cost= 1.42109e-14 **
+**Training cost= 36.2497**
+**W= 3.35098**
+**b= -2.07693**
+**Testing... (Mean square loss Comparison) Testing cost= 1.42109e-14**
 **Absolute mean square loss difference: 36.2497**
