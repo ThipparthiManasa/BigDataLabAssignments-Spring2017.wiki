@@ -2,9 +2,11 @@
 **Write a TensorFlow program for the following Task. **
 **a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy, **
 
-Dataset:
+**Dataset:**
 
 For this I have considered **Optical Recognition of Handwritten Digits Dataset**
+
+**Link:**
 
 Downloaded the data set from https://archive.ics.uci.edu/ml/datasets/Optical+Recognition+of+Handwritten+Digits
 
