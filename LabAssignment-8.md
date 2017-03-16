@@ -1,6 +1,6 @@
 ### TensorFlow Programming:
-**Write a TensorFlow program for the following Task. **
-**a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy, **
+**Write a TensorFlow program for the following Task.**
+**a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy,**
 
 **Dataset:**
 
