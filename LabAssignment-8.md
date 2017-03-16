@@ -78,7 +78,7 @@ I have tested the trained model using softmax regression and calculated the accu
 
 **Cross Histogram:**
 
-[[[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-8/Documentation/Softmax-Screenshots/TrainCrossHist.JPG]]]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-8/Documentation/Softmax-Screenshots/TrainCrossHist.JPG]]
 
 ### Google Cardboard App:
 **Develop a Cardboard App that is relevant to your own project**
