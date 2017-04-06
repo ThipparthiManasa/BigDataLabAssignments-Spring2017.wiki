@@ -176,6 +176,12 @@ Visual Question Answering Using Google Conversation API:
 
 First a Client App which links web application and web simulator is deployed in heroku and a URL is generated that url is given in Webhook in API.AI
 
+**Heroku:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/heroku.PNG]]
+
+**Webhook Url:**
+
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/Webhook.png]]
 
 **Intents:**
