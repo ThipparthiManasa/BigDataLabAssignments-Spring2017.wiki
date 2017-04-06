@@ -1,8 +1,8 @@
 **TensorFlow Programming:**
-**Write a TensorFlow program for the following Task.**
+**Write a TensorFlow program for the following Task**
 **a.Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc.**
-**b.Visualizations (Tensor Board): training, loss, weights etc. and validation. **
-**c.Report Confusion Matrix for training and validation/testing.In the Wiki Page, include a brief description of your dataset and your approach/results for this task.**
+**b.Visualizations (Tensor Board): training, loss, weights etc. and validation**
+**c.Report Confusion Matrix for training and validation/testing.In the Wiki Page, include a brief description of your dataset and your approach/results for this task**
 
 **Dataset:**
 
