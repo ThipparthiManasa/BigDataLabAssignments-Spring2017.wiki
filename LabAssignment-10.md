@@ -172,3 +172,34 @@ This is the accuracy obtained while predicting the image type. We will get the A
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/WebApplication/Accuracy.PNG]]
 
+Visual Question Answering Using Google Conversation API:
+
+First a Client App which links web application and web simulator is deployed in heroku and a URL is generated that url is given in Webhook in API.AI
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/Webhook.png]]
+
+**Intents:**
+
+Intents are created in API.AI corresponding the type of images we are using.
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/intents.png]]
+
+This is the web application which is linked to Google Web Simulator. Based on the commands in the Google web simulator the action is performed in the Web Application. Once a question is asked in the google simulator it is directed to the Client App where corresponding action is performed and requested images are displayed.
+
+**Showing Mango Images:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/Websimulator1.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/image1.png]]
+
+**Showing Apple Images:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/Websimulator3.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/image3.png]]
+
+**Showing Guava Images:**
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/Websimulator2.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-10/Documentation/Screenshots/GoogleConv/image2.png]]
