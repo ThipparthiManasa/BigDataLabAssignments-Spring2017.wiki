@@ -1,9 +1,9 @@
 **1.TensorFlowProgramming:**
 **Write a TensorFlow program for the following Task. a.Generate captions for your own dataset that is not covered in class tutorial using the model provided.b.Generate 4 captions for each image. (Beam Search k=4)In the Wiki Page, include a brief description of your dataset and your approach/results for this task.**
 
-The objective of this assignment is to generate captions for our images. For this we are considering a dataset and training the images and obtaining the individual captions out of these images. We are then using this data to generate captions to our dataset.
+In this I have generated captions for the images. To generate the captions I have first considered a dataset and obtained individual captions for these images by training with the dataset considered and then we are using this training data to generate captions for our dataset.
 
-And for an image we can generate as many captions as possible with the help of a variable called Beam variable. Here as per the guidelines we are generating 4 different captions for every image considered. Each caption consists of a score which tells us about the realtion of the caption to that image.
+For a particular image we can generate as many captions as possible with the help of Beam variable. Here I have generated 4 captions for each and every image. Each caption consists of a score which tells us about the relation of the caption to that image.
 
 **Program:**
 This the program that generates captions.
@@ -28,7 +28,7 @@ These are the captions generated for different images
 **a.Develop a web based question and answering system similar to that covered in class.**
 **b.Develop Q & A that is related to your project.**
 
-This section deals with the interaction of human and the program using the Google Conversation API. This can be achieved by uploading the image classification tensorflow project to heroku and linking it with the web based UI. This way when we ask for a certain class of images the image is then queried in the tensorflow application and then the corresponding images are displayed in the Web UI.
+This is the web application that enables the interaction between human and the program using Google Conversation API.For this I have written a tensorflow program that detects the type of image in deployed that program in Heroku. Then we link the heroku app to the Web Application using Web Simulator. When we query a particular image through Web Simulator the input from web simulator is passed to Heroku where the images are identified and returned back to Web Application where we can view the images that we have queried.
 
 **ClientApp:**
 
