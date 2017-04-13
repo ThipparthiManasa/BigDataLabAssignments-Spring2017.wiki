@@ -27,3 +27,5 @@ These are the captions generated for different images
 **2.Web based Q and A**
 **a.Develop a web based question and answering system similar to that covered in class.**
 **b.Develop Q & A that is related to your project.**
+
+This section deals with the interaction of human and the program using the Google Conversation API. This can be achieved by uploading the image classification tensorflow project to heroku and linking it with the web based UI. This way when we ask for a certain class of images the image is then queried in the tensorflow application and then the corresponding images are displayed in the Web UI.
