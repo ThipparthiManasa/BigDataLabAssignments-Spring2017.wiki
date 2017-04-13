@@ -8,21 +8,21 @@ And for an image we can generate as many captions as possible with the help of a
 **Program:**
 This the program that generates captions.
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Program.PNG]]
 
 **Captions Generated:**
 This is the output that is generated when we run the above program.
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Caption.PNG]]
 
 **Captions For Images:**
 These are the captions generated for different images
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/img1.PNG]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/img2.PNG]]
 
-[[]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/img3.PNG]]
 
 **2.Web based Q and A**
 **a.Develop a web based question and answering system similar to that covered in class.**
