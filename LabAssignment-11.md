@@ -29,3 +29,42 @@ These are the captions generated for different images
 **b.Develop Q & A that is related to your project.**
 
 This section deals with the interaction of human and the program using the Google Conversation API. This can be achieved by uploading the image classification tensorflow project to heroku and linking it with the web based UI. This way when we ask for a certain class of images the image is then queried in the tensorflow application and then the corresponding images are displayed in the Web UI.
+
+**ClientApp:**
+
+This is the program that connects client to the server.
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/clientApp.png]]
+
+**Heroku:**
+
+Deploying the application in heroku.
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/heroku.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/heroku.PNG]]
+
+**Intents:**
+
+These are the intents created in API.AI
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/Intents.png]]
+
+**Output:**
+The web application is connected to the tensorflow application running in the heroku and then the images are analyzed and sent back to the web application.
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/WebSimulator1.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/image1.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/WebSimulator2.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/image2.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/WebSimulator3.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/image3.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/WebSimulator4.png]]
+
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/image4.png]]
