@@ -42,7 +42,7 @@ Deploying the application in heroku.
 
 [[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/Screenshots/Q%26A/heroku.png]]
 
-[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-5/Documentation/Screenshots/VideoAnnotsation/heroku.PNG]]
+[[https://github.com/ManasaReddyThipparthi/BigData-Spring2017/blob/master/LabAssignment-11/Documentation/herokuDeployment.JPG]]
 
 **Intents:**
 
